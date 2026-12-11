@@ -1,0 +1,78 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="kalkulyator 5chast"/>
+        <attribute name="authors" value="user"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-11 10:15:58 "/>
+        <attribute name="created" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0xMTsiMDk6MDQ6NDcgIjsyNzM3"/>
+        <attribute name="edited" value="dXNlcjtXSU4tTUxVUzVUT0tMMks7MjAyNi0xMi0xMTsiMTA6MTU6NTggIjsxOzI4NDE="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="tanlov" type="Integer" array="False" size=""/>
+            <declare name="a" type="Real" array="False" size=""/>
+            <declare name="b" type="Real" array="False" size=""/>
+            <declare name="natija" type="Real" array="False" size=""/>
+            <declare name="m" type="Real" array="False" size=""/>
+            <declare name="xato" type="Boolean" array="False" size=""/>
+            <declare name="amallarSoni" type="Integer" array="False" size=""/>
+            <declare name="xatolarSoni" type="Integer" array="False" size=""/>
+            <declare name="engKatta" type="Real" array="False" size=""/>
+            <declare name="birinchi" type="Boolean" array="False" size=""/>
+            <assign variable="m" expression="0"/>
+            <assign variable="amallarSoni" expression="0"/>
+            <assign variable="xatolarSoni" expression="0"/>
+            <assign variable="birinchi" expression="true"/>
+            <do expression="tanlov !=0">
+                <output expression="&quot;1 -slojeniye&quot;" newline="True"/>
+                <output expression="&quot;2 -vichitaniye&quot;" newline="True"/>
+                <output expression="&quot;3 -umnojeniye&quot;" newline="True"/>
+                <output expression="&quot;4 -deleniye&quot;" newline="True"/>
+                <output expression="&quot;5 -stepen&quot;" newline="True"/>
+                <output expression="&quot;6 -kvadratniy koren&quot;" newline="True"/>
+                <output expression="&quot;7 -factorial&quot;" newline="True"/>
+                <output expression="&quot;8 -Div i Mod&quot;" newline="True"/>
+                <output expression="&quot;9 - nod i nok&quot;" newline="True"/>
+                <output expression="&quot;10 -procent&quot;" newline="True"/>
+                <output expression="&quot;0 -vihod&quot;" newline="True"/>
+                <input variable="(tanlov)"/>
+                <do expression="tanlov &lt;0 or tanlov&gt; 10">
+                    <output expression="&quot;takoy operasii net,vvedite snova&quot;" newline="True"/>
+                    <input variable="tanlov"/>
+                    <do expression="tanlov &lt;0 or tanlov&gt; 10"/>
+                    <if expression="tanlov==1">
+                        <then>
+                            <input variable="a"/>
+                            <input variable="b"/>
+                            <assign variable="natija" expression="a+b"/>
+                            <assign variable="xato" expression="false"/>
+                        </then>
+                        <else>
+                            <if expression="tanlov==2">
+                                <then>
+                                    <input variable="a"/>
+                                    <input variable="b"/>
+                                    <assign variable="natija" expression="a-b"/>
+                                    <assign variable="xato" expression="false"/>
+                                </then>
+                                <else>
+                                    <if expression="tanlov==3">
+                                        <then>
+                                            <input variable="a"/>
+                                            <input variable="b"/>
+                                            <assign variable="natija" expression="a*b"/>
+                                            <assign variable="xato" expression="false"/>
+                                        </then>
+                                        <else/>
+                                    </if>
+                                </else>
+                            </if>
+                        </else>
+                    </if>
+                </do>
+            </do>
+        </body>
+    </function>
+</flowgorithm>
